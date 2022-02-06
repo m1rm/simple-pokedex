@@ -45,3 +45,9 @@ h1 {
 .pokecard-flex-container span {
     margin-top: 2rem;
 }
+
+.pokecard-flex-container img {
+    margin-top: 2rem;
+    height: 250px;
+    width: 250px;
+}
