@@ -51,3 +51,19 @@ h1 {
     height: 250px;
     width: 250px;
 }
+
+.grass { background-color: #4FC1A6; }
+.fire { background-color: #FA6555; }
+.water { background-color: #429BED; }
+.bug { background-color: #32CD32; }
+.normal { background-color: #99AABB; }
+.poison { background-color: #7C538C; }
+.electric { background-color: #F6C747; }
+.ground { background-color: #B1736C; }
+.fighting { background-color: #99AABB; }
+.psychic {background-color: #7C538C}
+.rock { background-color: #303943; }
+.ghost { background-color: #7C538C; }
+.ice { background-color: #429BED; }
+.dragon { background-color: #B1736C; }
+
