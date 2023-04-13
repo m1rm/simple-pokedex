@@ -1,0 +1,69 @@
+body {
+    background-color: #fff;
+    font-family: Helvetica, Sans-Serif, serif;
+    font-size: 20px;
+}
+
+main {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr));
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    gap: 16px;
+    margin: 0;
+}
+
+.card-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    margin: 16px;
+    font-weight: bolder;
+}
+
+.card-content {
+    text-align: center;
+}
+
+.pokemon-description {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    margin: 16px;
+}
+
+.container {
+    container-type: inline-size;
+}
+
+@container (min-inline-size: 620px) {
+    .card-content {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .card-content img {
+        margin: 16px;
+    }
+
+    .pokemon-description {
+        white-space: normal;
+        word-wrap: break-word;
+    }
+}
+
+.grass { background-color: #4FC1A6; opacity: 0.8; }
+.fire { background-color: #fa5555; opacity: 0.8;}
+.water { background-color: #429BED; opacity: 0.8; }
+.bug { background-color: #32CD32; opacity: 0.8; }
+.normal { background-color: #99AABB; opacity: 0.8; }
+.poison { background-color: #7C538C; opacity: 0.8; }
+.electric { background-color: #F6C747; opacity: 0.8; }
+.ground { background-color: #B1736C; opacity: 0.8; }
+.fighting { background-color: #99AABB; opacity: 0.8; }
+.psychic {background-color: #7C538C; opacity: 0.8; }
+.rock { background-color: #303943; opacity: 0.8; }
+.ghost { background-color: #7C538C; opacity: 0.8; }
+.ice { background-color: #429BED; opacity: 0.8; }
+.dragon { background-color: #B1736C; opacity: 0.8; }
+

@@ -1,13 +1,18 @@
-# simple-pokedex
-Pokédex of the original 151 Pokémon realised with HTML, CSS &amp; JS
+# ConQuer
 
-## prerequisites
-1. nodejs
-2. install nodejs' http server with `npm install -g http-server`
+Conquer the world with container queries.  
+Catch 'em all in action with the original 151 Pokémon.
 
-##setup
+
+### prerequisites
+1. php
+
+### setup
 
 1. Clone the repository.
 2. Open a terminal and cd into the project root
-3. start a nodejs webserver with `http-server -c-1` (preset to port 8080 on localhost)
-4. Open the Pokédex at: http://127.0.0.1:8080
+3. start a php webserver with `php -S localhost:8000`  
+4a. Open the Pokédex at: http://localhost:8000/  
+4b. The container query example can be viewed at http://localhost:8000/conQuer.html
+5. See container queries in action
+
