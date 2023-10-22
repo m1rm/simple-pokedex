@@ -1,8 +1,8 @@
-# ConQuer
-
-Conquer the world with container queries.  
-Catch 'em all in action with the original 151 Pokémon.
-
+# Simple Pokédex
+My exploration of what you can achieve going vanilla.
+This repo contains:
+- web components
+- js modules
 
 ### prerequisites
 1. php
@@ -14,5 +14,3 @@ Catch 'em all in action with the original 151 Pokémon.
 3. start a php webserver with `php -S localhost:8000`  
 4a. Open the Pokédex at: http://localhost:8000/  
 4b. The container query example can be viewed at http://localhost:8000/conQuer.html
-5. See container queries in action
-
